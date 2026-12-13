@@ -1,0 +1,110 @@
+{
+    "layer": "top",
+    "margin-top":10,
+    "margin-bottom":10,
+    "margin-left":10,
+    "margin-right":10,
+    "height":40,
+    "modules-left": ["sway/workspaces","custom/seperator","sway/mode","sway/window"],
+    "modules-center": ["custom/seperator","clock","custom/seperator"],
+    "modules-right": ["custom/seperator","cpu","custom/seperator","pulseaudio","custom/seperator","network",
+	    "custom/nmtui","custom/seperator","battery","custom/seperator","custom/power"],
+    "sway/window": {
+        "max-length": 50
+    },
+    "custom/power":{
+	    "format":"⏻",
+	    "tooltip":false,
+	    "on-click":"~/.config/waybar/power.sh"
+    },
+    "custom/seperator":{
+	    "format":"|",
+	    "toottip":false
+    },
+    "network": {
+	"interface": "wlp2s0",
+	"format": "{ifname}",
+	"format-wifi": "{ essid} ({signalStrength}%)   ",
+	"format-ethernet": "{ifname} ",
+	"format-disconnected": "", //An empty format will hide the module.
+	"format-disconnected": "",
+	"tooltip-format": "{ifname}",
+	"tooltip-format-wifi": " {essid} ({signalStrength}%)   ",
+	"tooltip-format-ethernet": "{ifname} ",
+	"tooltip-format-disconnected": "Disconnected",
+	"max-length": 50
+    },
+   "custom/nmtui":{
+	   "format":" ",
+	   "on-click":"swaymsg exec 'alacritty --class nmtui-float -e nmtui'",
+	   "tooltip-format":"Open nmtui"
+   },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+	"clock": {
+		"format": "{:%H:%M}  ",
+		"format-alt": "{:%A, %B %d, %Y (%R)} 󰃰 ",
+		"tooltip-format": "<tt><small>{calendar}</small></tt>",
+		"calendar": {
+			"mode"             : "year",
+			"mode-mon-col"     : 3,
+			"weeks-pos"        : "right",
+			"first-day-of-week": 1,
+			"on-scroll"        : 1,
+			"on-click-right"   : "mode",
+			"format": {
+				"months":     "<span color='#ebdbb2'><b>{}</b></span>",
+				"days":       "<span color='#bdae93'><b>{}</b></span>",
+				"weeks":      "<span color='#fb4934'><b>W{}</b></span>",
+				"weekdays":   "<span color='#ebdbb2'><b>{}</b></span>",
+				"today":      "<span color='#8ec07c'><b><u>{}</u></b></span>"
+			}
+		},
+		"actions": {
+			"on-click-right": "mode",
+			"on-click-forward": "tz_up",
+			"on-click-backward": "tz_down",
+			"on-scroll-up": "shift_up",
+			"on-scroll-down": "shift_down"
+		}
+	},
+    "pulseaudio": {
+	"format": "{volume}% {icon}",
+	"format-bluetooth": "{volume}% {icon}",
+	"format-muted": "",
+	"format-icons": {
+		"alsa_output.pci-0000_00_1f.3.analog-stereo": "",
+		"alsa_output.pci-0000_00_1f.3.analog-stereo-muted": "",
+		"headphone": "",
+		"hands-free": "󰂑",
+		"headset": "󰂑",
+		"phone": "",
+		"phone-muted": "",
+		"portable": "",
+		"car": "",
+		"default": ["", ""]
+	},
+	"scroll-step": 1,
+	"on-click": "pavucontrol"
+    },
+	"network": {
+		"interface": "wlan0",
+		"format": "{ifname}",
+		"format-wifi": "{essid} ({signalStrength}%) ",
+		"format-ethernet": "{ifname} ",
+		"format-disconnected": "", //An empty format will hide the module.
+		"format-disconnected": "",
+		"tooltip-format": "{ifname}",
+		"tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+		"tooltip-format-ethernet": "{ifname} ",
+		"tooltip-format-disconnected": "Disconnected",
+		"max-length": 50
+	},
+	"cpu": {
+		"interval": 10,
+		"format": "{}% ",
+		"max-length": 10
+}
+}

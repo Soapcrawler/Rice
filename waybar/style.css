@@ -1,0 +1,123 @@
+
+/*---------------------------------------------------------
+ *                  COLOUR PALLETE
+ *-------------------------------------------------------*/
+@define-color dred #cc241d;
+@define-color dgreen #98971a;
+@define-color dyellow #d79921;
+@define-color dblue #458588;
+@define-color dpurple #b16286;
+@define-color daqua #689d6a;
+@define-color grey #928374;
+@define-color red #fb4934;
+@define-color green #b8bb26;
+@define-color yellow #fabd2f;
+@define-color blue #83a598;
+@define-color purple #d3869b;
+@define-color aqua #8ec07c;
+@define-color fg #ebdbb2;
+@define-color bg #282828;
+@define-color dfg #bdae93;
+@define-color dbg #1d2021;
+@define-color bg1 #3c3836;
+*{
+    /*border:2px solid @fg;*/
+    border:none;
+    font-family: "JetBrainsMono Nerd Font",Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    min-height: 0;
+    padding:0;
+    margin:0;
+    font-weight:bolder;
+}
+window#waybar{
+    background-color:@bg1;
+    border-radius:12px;
+}
+
+/*------------------------------------------------------------
+ *                COMMON MODULE STYLING                         
+ *----------------------------------------------------------*/
+
+#workspaces,
+#cpu,
+#pulseaudio,
+#clock,
+#battery,
+#window,
+#network,
+#custom-power
+{
+    padding:0.8rem;
+    margin-left:1rem;
+    margin-right:1rem;
+    border-radius:6px;
+    background-color:@bg1;
+    color:@fg;
+}
+
+tooltip {
+  background: @bg1;
+  color:@fg;
+  opacity:0.8;
+  border: 1px solid @dred;;
+}
+tooltip label {
+  color: @fg;
+}
+
+/*-------------------------------------------------------------
+ *              SPECIFIC MODULE STYLING
+-------------------------------------------------------------*/
+#custom-seperator{
+	 background-color:@bg1;
+	 color:@dfg;
+ }
+ #custom-nmtui{
+	 background-color:@bg1;
+	 color:@fg;
+ }
+#workspaces button {
+    padding-left: 10px;
+    padding-right:10px;
+    background: transparent;
+    color: @fg;
+    background-color:@bg1;
+    border-bottom: 3px solid transparent;
+    border-top: 4px solid transparent;
+    border-left: 2px solid transparent;
+}
+
+#workspaces button.focused {
+    background: @bg1;
+    color: @red;
+    border-bottom: 3px solid @fg;
+}
+
+#workspaces button.active{
+    color:@dred
+}
+#workspaces button.hower{
+        color:@fg4;
+}
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid @fg;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
+
+#battery.warning:not(.charging) {
+    background: #f53c3c;
+    color: white;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}

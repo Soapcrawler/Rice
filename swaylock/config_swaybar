@@ -1,0 +1,20 @@
+#~/.config/swaylock/config
+image=/home/abhijit/Pictures/skull.png
+
+ring-color=ebdbb2
+inside-color=bdae93
+
+inside-wrong-color=fb4934
+ring-wrong-color=cc241d
+
+inside-clear-color=fabd2f
+ring-clear-color=d79921
+
+verifying-color=83a598
+verifying-inside-color=458588
+
+font="JetBrainsMono Nerd Font"
+font-size=36
+
+#pos
+indicator-x-position=1700
