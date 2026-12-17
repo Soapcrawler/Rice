@@ -1,5 +1,5 @@
 #~/.config/swaylock/config
-image=/home/abhijit/Pictures/wall.png
+image=~/Pictures/wall.png
 
 ring-color=ebdbb2
 inside-color=bdae93
