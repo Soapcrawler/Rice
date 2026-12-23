@@ -6,7 +6,7 @@
     "margin-right":10,
     "height":40,
     "modules-left": ["sway/workspaces","custom/seperator","sway/mode","sway/window"],
-    "modules-center": ["custom/seperator","clock","custom/seperator"],
+    "modules-center": ["clock"],
     "modules-right": ["custom/seperator","cpu","custom/seperator","pulseaudio","custom/seperator","network",
 	    "custom/nmtui","custom/seperator","battery","custom/seperator","custom/power"],
     "sway/window": {

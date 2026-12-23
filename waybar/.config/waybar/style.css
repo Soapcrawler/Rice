@@ -21,14 +21,13 @@
 @define-color dbg #1d2021;
 @define-color bg1 #3c3836;
 *{
-    /*border:2px solid @fg;*/
     border:none;
-    font-family: "JetBrainsMono Nerd Font",Roboto, Helvetica, Arial, sans-serif;
-    font-size: 14px;
+    font-family: "Jet Brains Mono Nerd Font";
     min-height: 0;
     padding:0;
     margin:0;
     font-weight:bolder;
+    font-size:14px;
 }
 window#waybar{
     background-color:@bg1;
@@ -56,19 +55,28 @@ window#waybar{
     color:@fg;
 }
 
+
+/*-------------------------------------------------------------
+ *              SPECIFIC MODULE STYLING
+-------------------------------------------------------------*/
+
+#clock{
+    font-size:30px;
+    background: linear-gradient(@bg1,@bg1,@bg1,@purple);
+    border-radius:0;
+    font-family: "BigBlueTermPlus Nerd Font Propo";
+}
+
 tooltip {
   background: @bg1;
   color:@fg;
   opacity:0.8;
-  border: 1px solid @dred;;
+  border: 1px solid @blue;
 }
 tooltip label {
   color: @fg;
 }
 
-/*-------------------------------------------------------------
- *              SPECIFIC MODULE STYLING
--------------------------------------------------------------*/
 #custom-seperator{
 	 background-color:@bg1;
 	 color:@dfg;
@@ -81,7 +89,7 @@ tooltip label {
     padding-left: 10px;
     padding-right:10px;
     background: transparent;
-    color: @fg;
+    color: @dblue;
     background-color:@bg1;
     border-bottom: 3px solid transparent;
     border-top: 4px solid transparent;
@@ -90,15 +98,16 @@ tooltip label {
 
 #workspaces button.focused {
     background: @bg1;
-    color: @red;
+    color: @aqua;
     border-bottom: 3px solid @fg;
+    background: linear-gradient(@bg1,@bg1,@dfg);
 }
 
 #workspaces button.active{
-    color:@dred
+    color:@aqua;
 }
 #workspaces button.hower{
-        color:@fg4;
+        color:@fg;
 }
 #mode {
     background: #64727D;
@@ -111,7 +120,6 @@ tooltip label {
         color: black;
     }
 }
-
 #battery.warning:not(.charging) {
     background: #f53c3c;
     color: white;
