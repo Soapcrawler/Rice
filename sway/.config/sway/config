@@ -89,7 +89,7 @@ default_floating_border pixel 2
 #--------------------------------------------------#
 #                  BORDER COLOURS                  #
 #--------------------------------------------------#
-client.focused #d3869b #d3869b #d3869b #d3869b #d3869b
+client.focused #d79921 #d79921 #d79921 #d79921 #d79921
 
 client.unfocused #bdae93 #bdae93 #bdae93 #bdae93 #bdae93
 

@@ -62,7 +62,7 @@ window#waybar{
 
 #clock{
     font-size:30px;
-    background: linear-gradient(@bg1,@bg1,@bg1,@purple);
+    background: linear-gradient(@bg1,@bg1,@dyellow);
     border-radius:0;
     font-family: "BigBlueTermPlus Nerd Font Propo";
 }
